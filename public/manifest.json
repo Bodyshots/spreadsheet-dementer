@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "key": "cfjjhjcjppmgmhjiphhgchaipoccmokj",
+  "name": "Sheets Incrementer",
+  "version": "1.0.0",
+  "description": "A Chrome extension to increment numbers in Google Sheets cells",
+  "action": {
+    "default_title": "Increment Sheets",
+    "default_popup": "index.html"
+  },
+  "oauth2": {
+    "client_id": "1057832696527-f4ehfhtk85km6daa5b5mbkibd874022r.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/spreadsheets",
+      "https://www.googleapis.com/auth/userinfo.email"
+    ]
+  },
+  "background": {
+    "service_worker": "service-worker.js"
+  },
+  "permissions": [
+    "scripting",
+    "activeTab",
+    "identity"
+  ],
+  "host_permissions": [
+    "https://*/*",
+    "http://*/*"
+  ]
+}
